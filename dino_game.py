@@ -82,7 +82,7 @@ class DinoGame:
     def spawn(self):
             rect = 0
             object_type = 0
-            rand_num = random.randint(11,12)
+            rand_num = random.randint(1,12)
             if rand_num < 5:
                 image = random.choice(self.small_cactus_images)
                 y = 300
