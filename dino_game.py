@@ -161,6 +161,12 @@ class DinoGame:
             obj["rect"].y = obj["rect_y"]
 
             #pygame.draw.rect(screen, (255, 0, 0), obj["rect"], 1)
+
+            for cloud in self.clouds:
+                cloud["rect"].x -= cloud["speed"]
+                screen.blit(self.cloud_img, cloud["rect"])
+                if cloud["rect"].right < 0:
+                    self.clouds.remove(cloud)
             
             if obj["rect"].right < 0:
                 self.objects.remove(obj)
@@ -186,12 +192,6 @@ class DinoGame:
         if random.randint(1,250) == 1:
             rect = self.cloud_img.get_rect(bottomleft=(650, random.randint(50,300)))
             self.clouds.append({"rect": rect, "speed": random.randint(1,3)})
-
-        for cloud in self.clouds:
-            cloud["rect"].x -= cloud["speed"]
-            screen.blit(self.cloud_img, cloud["rect"])
-            if cloud["rect"].right < 0:
-                self.clouds.remove(cloud)
 
         self.frames += 1
 
@@ -220,9 +220,7 @@ while running:
     
     screen.fill((255,255,255))
 
-
     game.step()
-    
     
     #pygame.draw.rect(screen, (255, 0, 0), game.hitbox, 1)
 
