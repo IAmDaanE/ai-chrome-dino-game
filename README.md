@@ -2,6 +2,10 @@
 
 A clone of the no internet game we all know. Written in python using the pygame library.
 
+---
+
+<img width="969" height="600" alt="image" src="https://github.com/user-attachments/assets/eb4402fe-709d-4f49-bc6a-97a827c55d74" />
+
 ## Getting Started
 
 ### Getting the Source
