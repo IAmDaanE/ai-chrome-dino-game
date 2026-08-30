@@ -10,10 +10,10 @@ A clone of the no internet game we all know. Written in python using the pygame 
 
 ### Getting the Source
 
-This project is [hosted on GitHub](https://github.com/IAmDaanE/chrome-dino-game). You can download the zip or clone this project directly using this command:
+This project is [hosted on GitHub](https://github.com/IAmDaanE/ai-chrome-dino-game). You can download the zip or clone this project directly using this command:
 
 ```
-git clone git@github.com:IAmDaanE/chrome-dino-game.git
+git clone git@github.com:IAmDaanE/ai-chrome-dino-game.git
 ```
 
 ### Running the Program
