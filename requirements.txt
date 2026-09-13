@@ -1,1 +1,2 @@
 pygame
+git+https://github.com/IAmDaanE/reinforcement-learning-library.git@master
