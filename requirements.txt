@@ -1,2 +1,2 @@
-pygame
-git+https://github.com/IAmDaanE/reinforcement-learning-library.git@master
+pygame-ce
+git+https://github.com/IAmDaanE/bare-bones-neat.git@master
