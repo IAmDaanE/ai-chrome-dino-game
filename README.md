@@ -4,7 +4,7 @@ Built using [my very own NEAT library](https://github.com/IAmDaanE/bare-bones-ne
 
 ---
 
-<video src="./assets/inference_screenrecording.mp4" controls width="600"></video>
+<video src="assets/inference_screenrecording.mp4" controls width="600"></video>
 
 ## About the Project
 
