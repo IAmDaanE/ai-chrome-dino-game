@@ -2,10 +2,11 @@
 
 Built using [my very own NEAT library](https://github.com/IAmDaanE/bare-bones-neat).
 
----
-
 ![Demo](assets/inference_screenrecording.gif)
+
 *this is not a timelapse*
+
+---
 
 ## About the Project
 
