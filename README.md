@@ -41,7 +41,7 @@ python src/train.py "models/v2"
 Run this command and watch what the resulting network looks like and how the model behaves. Replace the string with the path to the saved model.
 
 ```
-python src/inference_ui.py "models/v1"
+python src/inference.py "models/v1"
 ```
 
 ## License
