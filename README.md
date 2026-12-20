@@ -11,7 +11,7 @@ Built using [my very own NEAT library](https://github.com/IAmDaanE/bare-bones-ne
 
 This repo contains the environments, the training script and also inference.py where you can load the saved model and see how it performs.
 
-The input to the neural network is how far the next obstacle is, how high the next obstacle is and the game speed. All normalized off course. The network then chooses between 3 options: duck, jump or just continue going straight. This worked remarkably well, after fixing the usual bugs the model instantly just kept going from the **2nd**(!) generation.
+The input to the neural network is how far the next obstacle is, how high the next obstacle is and the game speed. All normalized off course. The network then chooses between 3 options: duck, jump or just continue going straight. This worked remarkably well, after fixing the usual bugs the model instantly just performed very well from the **2nd**(!) generation.
 
 The training and inference visualizations are part of the barebones_neat library.
 
