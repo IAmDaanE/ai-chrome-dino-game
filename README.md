@@ -8,9 +8,9 @@ https://github.com/user-attachments/assets/10d6d889-d0c2-4158-832b-4c63f205f955
 
 ## About the Project
 
-This repo contains the environments, the training script and also inference_ui.py where you can load the saved model and see how it performs.
+This repo contains the environments, the training script and also inference.py where you can load the saved model and see how it performs.
 
-The input to the neural network is the relative angle of the way the agent is facing. If it's negative the agent should turn left and vice versa. This is a very simple state and action space and use case of NEAT. I mainly built this project to test my algorithms and learn how to use the library. Therefore, when training the v1 model i made everything very simple: no new nodes or connections can spawn, the evolution is based solely on evolving weights and biases.
+The input to the neural network is how far the next obstacle is, how high the next obstacle is and the game speed. All normalized off course. The network then chooses between 3 options: duck, jump or just continue going straight. This worked remarkably well, after fixing the usual bugs the model instantly just kept going from the **2nd**(!) generation.
 
 The training and inference visualizations are part of the barebones_neat library.
 
