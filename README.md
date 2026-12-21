@@ -1,6 +1,6 @@
 # Chrome Dino Game AI
 
-Built using [my very own NEAT library](https://github.com/IAmDaanE/bare-bones-neat).
+Built with a neuroevolution algorithm using [my very own bare-bones-neat library](https://github.com/IAmDaanE/bare-bones-neat).
 
 ![Demo](assets/inference_screenrecording.gif)
 
