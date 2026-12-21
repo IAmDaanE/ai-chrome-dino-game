@@ -21,8 +21,11 @@ parser.add_index = parser.add_argument(
         help="Where is the model you want to use?"
     )
 
+parser.add_argument("--spedup", action="store_true", help="Speed up the game, the AI can handle it.")
+
 args = parser.parse_args()
 model_path = Path(args.model_path)
+spedup = args.spedup
 
 master_env = MasterEnv()
 master_env.agent_envs.append(AgentEnv(master_env))
@@ -59,4 +62,5 @@ while running:
     screen.blit(game_surface, (0, 0))
 
     pygame.display.update()
-    #clock.tick(60)
+    if not spedup:
+        clock.tick(60)
