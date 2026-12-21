@@ -88,7 +88,7 @@ while running:
         if alive == 0:
             best_genome_class = neat.get_best_agent()["compiled_genome_class"]
             screen.fill((255, 255, 255))
-            vis.full_draw(best_genome_class, neat, network_hor_padding=80, left_names_offset=69, right_names_offset=8, vert_names_offset=8, max_line_thickness=11)
+            vis.full_draw_no_graph(best_genome_class, neat, network_hor_padding=80, left_names_offset=69, right_names_offset=8, vert_names_offset=8, max_line_thickness=11)
             neat.create_new_generation()
             neat.sort_into_species()
             neat.genome_pool.clear()
