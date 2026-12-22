@@ -58,7 +58,7 @@ while running:
     master_env.render(game_surface)
     master_env.render_score_text(game_surface)
     master_env.agent_envs[0].render(game_surface)
-    vis.full_draw(network.compiled_genome, network, network_hor_padding=80, left_names_offset=68, right_names_offset=8, vert_names_offset=8, network_weight_mult=7, max_line_thickness=11)
+    vis.full_draw(network.compiled_genome, network, network_hor_padding=80, left_names_offset=68, right_names_offset=8, vert_names_offset=8, network_weight_mult=10, max_line_thickness=15)
     screen.blit(game_surface, (0, 0))
 
     pygame.display.update()
